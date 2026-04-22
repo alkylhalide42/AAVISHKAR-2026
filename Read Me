@@ -1,0 +1,24 @@
+AAVISHKAR 2026 - Team Submissions Hub
+📌 Instructions for Teams
+Clone the repository
+
+Checkout your assigned branch:
+
+git checkout team-XX
+Add your project files
+
+Push your code:
+
+git add .
+git commit -m "Team XX submission"
+git push origin team-XX
+🚫 Rules
+Do NOT push to main branch
+Do NOT edit other teams' work
+Only use your assigned branch
+📂 Branch Format
+
+team-01
+team-02
+...
+team-43
